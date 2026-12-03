@@ -41,11 +41,41 @@ Muse Spark duel has already failed twice to predict the live glm-5.3-flash
 judge (v2 won thin then lost 13,074 points live; v3 won by margin 2 then
 fell to #413).
 
+## Rework (3 Des 2026 ~17:43–18:05 WIB, atas perintah "Gas, rework dulu baru submit" + "bikin REALISTIK")
+
+Duel v4 lama TIDAK lolos ambang (vs #1 seri/kalah tipis, vs #2 seri margin 1).
+Dua kelemahan diperbaiki, plus gaya realistis atas perintah user:
+
+- **Arsitektur 4 panel dibedakan:** panel 4 Seoul = menara kaca modern
+  (tower gradient + refleksi langit + courthouse kecil + bendera Korea + gavel);
+  panel 11 KL = siluet Petronas (dua menara kaca + skybridge, langit senja);
+  panel 12 Fort Hood = gerbang militer (pilar batu + gerbang besi + papan
+  "FORT HOOD" + bendera Texas + gardu); panel 14 Rajya Sabha = fasad
+  segitiga/heksagonal parlemen baru (atap segitiga + tier + finial).
+- **Peta digambar ulang dot-grid** (mask LAND_ROWS 60×19, diproyeksikan lewat
+  proj() yang sama dengan pin) — kontinen dikenali, bukan blob poligon kasar.
+- **Realistis di SEMUA adegan (3 hero + 11 medium) dan peta:** helper baru
+  (lerp, vgrad, hgrad, soft_disc glow, speckle, ground_grad) — gradien halus,
+  bayangan lembut, highlight, tekstur permukaan; bukan bentuk flat warna solid.
+  3 hero digradien + glow (Kyiv langit malam + asap, kereta + gunung berbayang,
+  chart bar gradien + garis 2°C glow); 7 panel lain digradien/diberi shading.
+- Struktur terverifikasi dipertahankan: 32 cerita, chip semua panel, WHY hero,
+  strip angka 6, TONIGHT 4 baris, footer.
+
+## Duel ulang v4-rework (juri Muse Spark, kedua urutan)
+
+File: `~/workspace/makefun/news-image-20261203-v4-rework-duel.md`.
+vs v3 MENANG BESAR; vs #1 ikancesi MENANG margin 2; vs #2 qpmboly MENANG
+margin 3; vs #3 uzumaki-ujang MENANG margin 2 — LOLOS ambang (menang jelas
+vs v3 DAN vs 3/3 top, kedua urutan). Caveat: margin vs #1/#3 tepat di batas 2,
+dan juri duel Muse Spark bukan juri live glm-5.3-flash.
+
 ## Build facts
 
 - `draw.py` written by hand in this session (PIL, DejaVu fonts, no
   network, no clock, no randomness). `main.ts` written by hand in two
   messages; it only copies the committed `entry.png` to the output dir.
 - Render verified visually side-by-side against the top 1–3 artifacts.
-- Determinism verified: two runs → identical sha256, 176,018 bytes,
-  1024×1024, ≤ 1 MiB.
+- Determinism verified: two runs → identical sha256, 202,281 bytes,
+  1024×1024, ≤ 1 MiB. sha256
+  `f4fb3a04b2454fb2d4433dd40809d269dc515c0cc58ac8df4dd4f4e284acc3ef`.

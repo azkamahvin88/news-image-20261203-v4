@@ -12,7 +12,8 @@ stories, and a footer strip naming earlier news that is *not* shown as
 
 ## The image
 
-`entry.png` — 1024×1024, ~176 KB, drawn entirely in code.
+`entry.png` — 1024×1024, 202,281 bytes, drawn entirely in code
+(realistic shading: gradients, soft shadows, highlights, texture).
 
 - **Hero 1 — Ukraine:** Russian strikes kill at least 25 across Ukraine
   (Kyiv opera house at night, drones overhead, low orange glow).
@@ -46,8 +47,9 @@ Two runs produce a byte-identical file (verified: same sha256).
 
 ## Verification
 
-- `python3 draw.py entry.png` → 1024×1024, 176,018 bytes (≤ 1 MiB)
+- `python3 draw.py entry.png` → 1024×1024, 202,281 bytes (≤ 1 MiB)
 - two runs → identical sha256
+  (`f4fb3a04b2454fb2d4433dd40809d269dc515c0cc58ac8df4dd4f4e284acc3ef`)
 - `node cli/makefun.mjs check` (kit) → pass
 
 ## Sources
