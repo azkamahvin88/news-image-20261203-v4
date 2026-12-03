@@ -1,8 +1,8 @@
 # Thursday 3 December 2026 — The World in One Day
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261203)
-[![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![date: 2026-12-03](https://img.shields.io/badge/date-2026--12--03-red)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/azkamahvin88/news-image-20261203-v4/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/azkamahvin88/news-image-20261203-v4/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One image that sums up Thursday 3 December 2026: **32 stories, 12 regions,
 14 drawn scenes** (3 heroes + 11 medium panels), a UTC timeline strip, a
